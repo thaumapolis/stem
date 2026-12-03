@@ -11,8 +11,7 @@ Open [`index.html`](index.html) in any modern browser. It is one self-contained 
 Try it without cloning: <https://thaumapolis.github.io/stem/>
 (published from this repository's committed `index.html` by the same deploy that
 builds the org front page, and verified byte-identical to it; that deploy runs on
-every push to the front page and once a day, so a commit from the last few hours
-can still be behind).
+every push to the front page  plus a best-effort scheduled run, so the copy on the wall can lag this repository, usually by hours and occasionally longer).
 
 ## What you are looking at
 
